@@ -93,7 +93,8 @@
 
 **支持的 WMPF 版本：**
 
-* 25806 (最新, credit @Redbeanw44602)
+* 26281 (最新, credit @Redbeanw44602, PR #327; 微信 4.1.13.29)
+* 25806 (credit @Redbeanw44602)
 * 25665 (credit @Redbeanw44602)
 * 14978 (credit @Redbeanw44602)
 * 14910 (credit, @CCLL-0x01)

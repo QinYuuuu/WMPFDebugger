@@ -96,7 +96,8 @@ To debug web pages of WeChat embedded browser, please refer to [EXTENSION.md](EX
 
 **Version histories:**
 
-* 25806 (latest, credit @Redbeanw44602)
+* 26281 (latest, credit @Redbeanw44602, PR #327; WeChat 4.1.13.29)
+* 25806 (credit @Redbeanw44602)
 * 25665 (credit @Redbeanw44602)
 * 14978 (credit @Redbeanw44602)
 * 14910 (credit @CCLL-0x01)
